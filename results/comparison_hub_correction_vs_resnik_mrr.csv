@@ -1,0 +1,8 @@
+condition,method,reference,metric,diff,lo,hi,p
+A. in-sample (optimistic),resnik_null,resnik,rr,-0.16158049662841348,-0.17956550798915866,-0.14369170364347725,0.0005
+B. held-out mixed,resnik_null,resnik,rr,0.13002608363912482,0.11413896615817412,0.14737946547365902,0.0005
+C. held-out mixed + noise/imprecision,resnik_null,resnik,rr,0.1621284394041402,0.14483761167766124,0.17860126395845086,0.0005
+D. held-out strict (pessimistic),resnik_null,resnik,rr,0.015199650289968418,0.010977894377260666,0.01977183712454685,0.0005
+"E. phenopackets, naive",resnik_null,resnik,rr,-0.29126076759355396,-0.3360452150606933,-0.24656420043105903,0.0005
+"F. phenopackets, leave-publication-out (all)",resnik_null,resnik,rr,-0.16775465434839223,-0.21367767740397173,-0.12432524577280822,0.0005
+"G. phenopackets, leave-publication-out (disease still annotated)",resnik_null,resnik,rr,-0.20857570759561897,-0.2643115459594259,-0.15506952472543822,0.0005

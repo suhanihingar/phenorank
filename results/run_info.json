@@ -1,0 +1,95 @@
+{
+  "package_version": "0.1.0",
+  "seed": 20261127,
+  "n_sim": 1500,
+  "n_boot": 2000,
+  "knowledge_base": {
+    "hpo_version": "hp/releases/2026-09-01",
+    "annotation_version": "2026-09-02",
+    "databases": "OMIM",
+    "n_terms": 19894,
+    "n_diseases": 8463,
+    "n_annotations": 148572,
+    "median_terms_per_disease": 12.0
+  },
+  "simulation_configs": {
+    "A. in-sample (optimistic)": {
+      "protocol": "in_sample",
+      "n_terms": 5,
+      "hide_fraction": 0.5,
+      "imprecision": 0.0,
+      "noise": 0,
+      "min_annotations": 6,
+      "frequency_weighted": true,
+      "hidden_share": 1.0
+    },
+    "B. held-out mixed": {
+      "protocol": "held_out",
+      "n_terms": 5,
+      "hide_fraction": 0.5,
+      "imprecision": 0.0,
+      "noise": 0,
+      "min_annotations": 6,
+      "frequency_weighted": true,
+      "hidden_share": 0.6
+    },
+    "C. held-out mixed + noise/imprecision": {
+      "protocol": "held_out",
+      "n_terms": 5,
+      "hide_fraction": 0.5,
+      "imprecision": 0.25,
+      "noise": 1,
+      "min_annotations": 6,
+      "frequency_weighted": true,
+      "hidden_share": 0.6
+    },
+    "D. held-out strict (pessimistic)": {
+      "protocol": "held_out",
+      "n_terms": 5,
+      "hide_fraction": 0.5,
+      "imprecision": 0.0,
+      "noise": 0,
+      "min_annotations": 6,
+      "frequency_weighted": true,
+      "hidden_share": 1.0
+    }
+  },
+  "phenopacket_store": "0.1.27",
+  "phenopacket_stats": {
+    "files": 10377,
+    "no_diagnosis": 0,
+    "disease_not_in_kb": 29,
+    "too_few_terms": 3,
+    "kept": 10345,
+    "cases_with_removed_annotations": 6785,
+    "cases_with_empty_profile": 2023
+  },
+  "n_unrepresented_after_lpo": 2023,
+  "excluded_terms": {
+    "n": 98777,
+    "pct_implied_by_target": 43.804731870779634,
+    "pct_background_rate": 3.6144929720781747,
+    "cases_with_excluded": 7155
+  },
+  "ms_per_query": {
+    "overlap": 0.23311983654031201,
+    "ic_overlap": 0.2294868735950388,
+    "resnik": 0.7891560990626196,
+    "resnik_bma": 2.8976185878808653,
+    "simgic": 0.9012967346551981,
+    "lr": 0.7253261073981601,
+    "resnik_null": 1.4732048797371207,
+    "lr_no_excluded": 0.5394369022107763
+  },
+  "runtime_seconds": 1165.1,
+  "specificity_mean_query_ic": {
+    "nonspecific half": 2.9957724426001655,
+    "specific half": 5.256274806003477
+  },
+  "annotation_selection_bias": {
+    "kb_median": 12.0,
+    "case_median": 49.0,
+    "disease_median": 29.0,
+    "mean_percentile": 83.59012394497825
+  }
+}

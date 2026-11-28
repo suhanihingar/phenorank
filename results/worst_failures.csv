@@ -1,0 +1,11 @@
+case_id,target,rank,n_terms,mean_query_ic,predicted
+PMID_31761904_Individual_NBAS_59,"Short stature, optic nerve atrophy, and pelger-huet anomaly",8423.0,2,6.08,3-Hydroxyacyl-Coa dehydrogenase deficiency
+PMID_31761904_Individual_NBAS_58,"Short stature, optic nerve atrophy, and pelger-huet anomaly",8423.0,2,6.08,3-Hydroxyacyl-Coa dehydrogenase deficiency
+PMID_31761904_Individual_NBAS_55,"Short stature, optic nerve atrophy, and pelger-huet anomaly",8423.0,2,6.08,3-Hydroxyacyl-Coa dehydrogenase deficiency
+PMID_32154675_Family_7_Patient_21,Loeys-Dietz syndrome 3,8385.0,1,2.39,"Cryptotia, familial"
+PMID_36182950_Patient_87,Intellectual developmental disorder with autism and macrocephaly,8344.0,2,3.39,"Thumb, distal hyperextensibility of"
+PMID_33875846_individual_row_22,"Intellectual developmental disorder, autosomal dominant 73",8323.0,6,2.87,"Polyhydramnios, chronic idiopathic"
+PMID_28611345_case_report,"Short stature, optic nerve atrophy, and pelger-huet anomaly",8289.0,7,4.4,"Citrullinemia, type II, neonatal-onset"
+PMID_31889758_child,"Short stature, optic nerve atrophy, and pelger-huet anomaly",8280.0,7,4.65,"Citrullinemia, type II, neonatal-onset"
+PMID_39013458_individual_KS130012,Kleefstra syndrome 1,8196.0,9,2.66,Kifafa seizure disorder
+PMID_31761904_Individual_NBAS_56,"Short stature, optic nerve atrophy, and pelger-huet anomaly",8158.0,1,6.15,Combined oxidative phosphorylation deficiency 46

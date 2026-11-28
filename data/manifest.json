@@ -1,0 +1,23 @@
+{
+  "created": "2026-11-28T06:49:48+00:00",
+  "files": {
+    "hp.obo": {
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/hp.obo",
+      "sha256": "93dace952fcb3ec4728818857f6ba76bc2d5312f4d83266519b8694b8e798f22",
+      "bytes": 10863613,
+      "version": "hp/releases/2026-09-01"
+    },
+    "phenotype.hpoa": {
+      "url": "https://github.com/obophenotype/human-phenotype-ontology/releases/download/v2026-09-01/phenotype.hpoa",
+      "sha256": "e89aa39c8f97bf5a52c5d160f9250a603681d630ade8ec2679d84ac5aece1f72",
+      "bytes": 35816037,
+      "version": "2026-09-02"
+    },
+    "all_phenopackets.zip": {
+      "url": "https://github.com/monarch-initiative/phenopacket-store/releases/download/0.1.27/all_phenopackets.zip",
+      "sha256": "d0c70005bb09b87035087516252b6b539fbc0415be7c664b73c9cde7eedf205a",
+      "bytes": 19431098,
+      "version": "0.1.27"
+    }
+  }
+}

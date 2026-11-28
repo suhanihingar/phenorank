@@ -1,0 +1,46 @@
+condition,method,reference,metric,diff,lo,hi,p
+A. in-sample (optimistic),lr,ic_overlap,top10,-0.015477975727975728,-0.021874646880896884,-0.009564456839456842,0.0005
+A. in-sample (optimistic),overlap,ic_overlap,top10,0.0,0.0,0.0,1.0
+A. in-sample (optimistic),resnik,ic_overlap,top10,-0.0075960529380563555,-0.010781571605167408,-0.004893445333453752,0.0005
+A. in-sample (optimistic),resnik_bma,ic_overlap,top10,-0.022144642394642394,-0.03052439134939135,-0.01449912494912495,0.0005
+A. in-sample (optimistic),resnik_null,ic_overlap,top10,-0.08814464239464238,-0.10339129967254967,-0.07346923655048655,0.0005
+A. in-sample (optimistic),simgic,ic_overlap,top10,-0.2901446423946424,-0.3131494343619344,-0.26706756021756023,0.0005
+B. held-out mixed,lr,ic_overlap,top10,-0.13633161366753174,-0.1551641781552777,-0.11737878929398875,0.0005
+B. held-out mixed,overlap,ic_overlap,top10,-0.12111933245656249,-0.1373301086460475,-0.10524029491483772,0.0005
+B. held-out mixed,resnik,ic_overlap,top10,-0.10693784077375884,-0.1266270155538457,-0.08715839608157544,0.0005
+B. held-out mixed,resnik_bma,ic_overlap,top10,0.03811283077691271,0.018066755332296274,0.06035682997422579,0.0005
+B. held-out mixed,resnik_null,ic_overlap,top10,0.06677949744357937,0.04267185934903167,0.08998960331013098,0.0005
+B. held-out mixed,simgic,ic_overlap,top10,0.06277949744357939,0.03841192769938454,0.0873891833959088,0.0005
+C. held-out mixed + noise/imprecision,lr,ic_overlap,top10,-0.0869817691007647,-0.10670447585741415,-0.06782620890611754,0.0005
+C. held-out mixed + noise/imprecision,overlap,ic_overlap,top10,-0.11296763087173553,-0.12809669541923294,-0.09706866484315568,0.0005
+C. held-out mixed + noise/imprecision,resnik,ic_overlap,top10,-0.0757595468785425,-0.09615815416566655,-0.055118364360533675,0.0005
+C. held-out mixed + noise/imprecision,resnik_bma,ic_overlap,top10,0.10157378645479084,0.07987133779264924,0.12471173410899501,0.0005
+C. held-out mixed + noise/imprecision,resnik_null,ic_overlap,top10,0.14157378645479085,0.11893181259696843,0.16486641218011472,0.0005
+C. held-out mixed + noise/imprecision,simgic,ic_overlap,top10,0.14157378645479082,0.11664905568471422,0.16702303406251223,0.0005
+D. held-out strict (pessimistic),lr,ic_overlap,top10,0.0013333333333333333,0.0,0.0033333333333333335,0.282
+D. held-out strict (pessimistic),overlap,ic_overlap,top10,0.0,0.0,0.0,1.0
+D. held-out strict (pessimistic),resnik,ic_overlap,top10,0.01686666666666667,0.010598333333333333,0.023666666666666666,0.0005
+D. held-out strict (pessimistic),resnik_bma,ic_overlap,top10,0.03933333333333333,0.03,0.04934999999999991,0.0005
+D. held-out strict (pessimistic),resnik_null,ic_overlap,top10,0.051333333333333335,0.04066666666666666,0.06333333333333334,0.0005
+D. held-out strict (pessimistic),simgic,ic_overlap,top10,0.04133333333333333,0.032,0.052,0.0005
+"E. phenopackets, naive",lr,ic_overlap,top10,-0.08218685087956804,-0.10478677785711124,-0.05964386117902228,0.0005
+"E. phenopackets, naive",lr_no_excluded,ic_overlap,top10,-0.020025358877670957,-0.03840163929794849,-2.8869510168198222e-05,0.049
+"E. phenopackets, naive",overlap,ic_overlap,top10,-0.018595928317395836,-0.03610458141600328,-0.0063033736324340384,0.0005
+"E. phenopackets, naive",resnik,ic_overlap,top10,-0.02684036980152304,-0.03754900607586723,-0.015019380369430636,0.0005
+"E. phenopackets, naive",resnik_bma,ic_overlap,top10,-0.09738871408298913,-0.12814139482877332,-0.06634772420660408,0.0005
+"E. phenopackets, naive",resnik_null,ic_overlap,top10,-0.29710637031950626,-0.35354253267980357,-0.24234804083478936,0.0005
+"E. phenopackets, naive",simgic,ic_overlap,top10,-0.48695116522155324,-0.5473587568386911,-0.4218377685461532,0.0005
+"F. phenopackets, leave-publication-out (all)",lr,ic_overlap,top10,-0.06607128859782685,-0.08949421302552489,-0.04240778044689324,0.0005
+"F. phenopackets, leave-publication-out (all)",lr_no_excluded,ic_overlap,top10,-0.025798847060875773,-0.04635687532952323,-0.00382176081217529,0.019
+"F. phenopackets, leave-publication-out (all)",overlap,ic_overlap,top10,-0.030735917129438437,-0.048930231375067974,-0.01774339916228492,0.0005
+"F. phenopackets, leave-publication-out (all)",resnik,ic_overlap,top10,-0.02448848894651225,-0.03704933614369591,-0.010247445892602267,0.0005
+"F. phenopackets, leave-publication-out (all)",resnik_bma,ic_overlap,top10,-0.07506932336763922,-0.10782527159042989,-0.042463656153687815,0.0005
+"F. phenopackets, leave-publication-out (all)",resnik_null,ic_overlap,top10,-0.21831537384196137,-0.28206142892047564,-0.15988367430940695,0.0005
+"F. phenopackets, leave-publication-out (all)",simgic,ic_overlap,top10,-0.3081655430058086,-0.37688400478075074,-0.2358424813093214,0.0005
+"G. phenopackets, leave-publication-out (disease still annotated)",lr,ic_overlap,top10,-0.08212767067924284,-0.10982783994280622,-0.05276192099032022,0.0005
+"G. phenopackets, leave-publication-out (disease still annotated)",lr_no_excluded,ic_overlap,top10,-0.03206537703591685,-0.05560117853783326,-0.006607352299664086,0.015
+"G. phenopackets, leave-publication-out (disease still annotated)",overlap,ic_overlap,top10,-0.03820752976496523,-0.059093994560782064,-0.02222879182708393,0.0005
+"G. phenopackets, leave-publication-out (disease still annotated)",resnik,ic_overlap,top10,-0.030436483177097975,-0.0461054683609617,-0.014144557633137348,0.001
+"G. phenopackets, leave-publication-out (disease still annotated)",resnik_bma,ic_overlap,top10,-0.09331304314904687,-0.13367926563123328,-0.05544036268802764,0.0005
+"G. phenopackets, leave-publication-out (disease still annotated)",resnik_null,ic_overlap,top10,-0.271380862442109,-0.34980148629745167,-0.2015156734896093,0.0005
+"G. phenopackets, leave-publication-out (disease still annotated)",simgic,ic_overlap,top10,-0.38307276342744906,-0.46611059840488944,-0.2986932746778961,0.0005

@@ -1,0 +1,408 @@
+{
+  "overlap": {
+    "top5": [
+      {
+        "rank": 1,
+        "disease_id": "OMIM:117550",
+        "disease_name": "Sotos syndrome",
+        "score": 6.0
+      },
+      {
+        "rank": 2,
+        "disease_id": "OMIM:122470",
+        "disease_name": "Cornelia de Lange syndrome 1",
+        "score": 6.0
+      },
+      {
+        "rank": 3,
+        "disease_id": "OMIM:147920",
+        "disease_name": "Kabuki syndrome 1",
+        "score": 6.0
+      },
+      {
+        "rank": 4,
+        "disease_id": "OMIM:214100",
+        "disease_name": "Peroxisome biogenesis disorder 1A (Zellweger)",
+        "score": 6.0
+      },
+      {
+        "rank": 5,
+        "disease_id": "OMIM:239300",
+        "disease_name": "Hyperphosphatasia with impaired intellectual development syndrome 1",
+        "score": 6.0
+      }
+    ],
+    "n_tied_at_top": 68,
+    "asxl": {
+      "ASXL1": {
+        "disease": "Bohring-Opitz syndrome",
+        "rank_range": [
+          251,
+          651
+        ]
+      },
+      "ASXL2": {
+        "disease": "Shashi-Pena syndrome",
+        "rank_range": [
+          69,
+          250
+        ]
+      },
+      "ASXL3": {
+        "disease": "Bainbridge-Ropers syndrome",
+        "rank_range": [
+          1,
+          68
+        ]
+      }
+    }
+  },
+  "ic_overlap": {
+    "top5": [
+      {
+        "rank": 1,
+        "disease_id": "OMIM:117550",
+        "disease_name": "Sotos syndrome",
+        "score": 10.309655788632774
+      },
+      {
+        "rank": 2,
+        "disease_id": "OMIM:122470",
+        "disease_name": "Cornelia de Lange syndrome 1",
+        "score": 10.309655788632774
+      },
+      {
+        "rank": 3,
+        "disease_id": "OMIM:147920",
+        "disease_name": "Kabuki syndrome 1",
+        "score": 10.309655788632774
+      },
+      {
+        "rank": 4,
+        "disease_id": "OMIM:214100",
+        "disease_name": "Peroxisome biogenesis disorder 1A (Zellweger)",
+        "score": 10.309655788632774
+      },
+      {
+        "rank": 5,
+        "disease_id": "OMIM:239300",
+        "disease_name": "Hyperphosphatasia with impaired intellectual development syndrome 1",
+        "score": 10.309655788632774
+      }
+    ],
+    "n_tied_at_top": 68,
+    "asxl": {
+      "ASXL1": {
+        "disease": "Bohring-Opitz syndrome",
+        "rank_range": [
+          309,
+          363
+        ]
+      },
+      "ASXL2": {
+        "disease": "Shashi-Pena syndrome",
+        "rank_range": [
+          175,
+          250
+        ]
+      },
+      "ASXL3": {
+        "disease": "Bainbridge-Ropers syndrome",
+        "rank_range": [
+          1,
+          68
+        ]
+      }
+    }
+  },
+  "resnik": {
+    "top5": [
+      {
+        "rank": 1,
+        "disease_id": "OMIM:105830",
+        "disease_name": "Angelman syndrome",
+        "score": 1.718275964772129
+      },
+      {
+        "rank": 2,
+        "disease_id": "OMIM:117360",
+        "disease_name": "Spinocerebellar ataxia 29, congenital nonprogressive",
+        "score": 1.718275964772129
+      },
+      {
+        "rank": 3,
+        "disease_id": "OMIM:117550",
+        "disease_name": "Sotos syndrome",
+        "score": 1.718275964772129
+      },
+      {
+        "rank": 4,
+        "disease_id": "OMIM:122470",
+        "disease_name": "Cornelia de Lange syndrome 1",
+        "score": 1.718275964772129
+      },
+      {
+        "rank": 5,
+        "disease_id": "OMIM:135900",
+        "disease_name": "Coffin-Siris syndrome 1",
+        "score": 1.718275964772129
+      }
+    ],
+    "n_tied_at_top": 195,
+    "asxl": {
+      "ASXL1": {
+        "disease": "Bohring-Opitz syndrome",
+        "rank_range": [
+          367,
+          421
+        ]
+      },
+      "ASXL2": {
+        "disease": "Shashi-Pena syndrome",
+        "rank_range": [
+          1,
+          195
+        ]
+      },
+      "ASXL3": {
+        "disease": "Bainbridge-Ropers syndrome",
+        "rank_range": [
+          1,
+          195
+        ]
+      }
+    }
+  },
+  "resnik_bma": {
+    "top5": [
+      {
+        "rank": 1,
+        "disease_id": "OMIM:617601",
+        "disease_name": "Intellectual developmental disorder, autosomal dominant 46",
+        "score": 1.5263733699061959
+      },
+      {
+        "rank": 2,
+        "disease_id": "OMIM:618103",
+        "disease_name": "Intellectual developmental disorder, autosomal recessive 64",
+        "score": 1.4932648255849719
+      },
+      {
+        "rank": 3,
+        "disease_id": "OMIM:616139",
+        "disease_name": "Developmental and epileptic encephalopathy 27",
+        "score": 1.4708914622422977
+      },
+      {
+        "rank": 4,
+        "disease_id": "OMIM:617787",
+        "disease_name": "Intellectual developmental disorder, autosomal dominant 50, with behavioral abnormalities",
+        "score": 1.4450540962265046
+      },
+      {
+        "rank": 5,
+        "disease_id": "OMIM:621468",
+        "disease_name": "Developmental and epileptic encephalopathy 120",
+        "score": 1.4302392671342665
+      }
+    ],
+    "n_tied_at_top": 1,
+    "asxl": {
+      "ASXL1": {
+        "disease": "Bohring-Opitz syndrome",
+        "rank_range": [
+          1398,
+          1398
+        ]
+      },
+      "ASXL2": {
+        "disease": "Shashi-Pena syndrome",
+        "rank_range": [
+          680,
+          680
+        ]
+      },
+      "ASXL3": {
+        "disease": "Bainbridge-Ropers syndrome",
+        "rank_range": [
+          626,
+          626
+        ]
+      }
+    }
+  },
+  "simgic": {
+    "top5": [
+      {
+        "rank": 1,
+        "disease_id": "OMIM:614333",
+        "disease_name": "Intellectual developmental disorder, autosomal recessive 29",
+        "score": 0.5493570281546386
+      },
+      {
+        "rank": 2,
+        "disease_id": "OMIM:300716",
+        "disease_name": "Intellectual developmental disorder, X-linked 95",
+        "score": 0.5248001541002223
+      },
+      {
+        "rank": 3,
+        "disease_id": "OMIM:301116",
+        "disease_name": "Intellectual developmental disorder, X-linked 113",
+        "score": 0.473507507618275
+      },
+      {
+        "rank": 4,
+        "disease_id": "OMIM:300984",
+        "disease_name": "Intellectual developmental disorder, X-linked 105",
+        "score": 0.4533556320716491
+      },
+      {
+        "rank": 5,
+        "disease_id": "OMIM:300848",
+        "disease_name": "Intellectual developmental disorder, X-linked 89",
+        "score": 0.3880877561207581
+      }
+    ],
+    "n_tied_at_top": 1,
+    "asxl": {
+      "ASXL1": {
+        "disease": "Bohring-Opitz syndrome",
+        "rank_range": [
+          3542,
+          3542
+        ]
+      },
+      "ASXL2": {
+        "disease": "Shashi-Pena syndrome",
+        "rank_range": [
+          1431,
+          1431
+        ]
+      },
+      "ASXL3": {
+        "disease": "Bainbridge-Ropers syndrome",
+        "rank_range": [
+          2483,
+          2483
+        ]
+      }
+    }
+  },
+  "lr": {
+    "top5": [
+      {
+        "rank": 1,
+        "disease_id": "OMIM:615829",
+        "disease_name": "Xia-Gibbs syndrome",
+        "score": 12.187386181940681
+      },
+      {
+        "rank": 2,
+        "disease_id": "OMIM:616900",
+        "disease_name": "Hypotonia, infantile, with psychomotor retardation and characteristic facies 3",
+        "score": 12.187386181940681
+      },
+      {
+        "rank": 3,
+        "disease_id": "OMIM:617507",
+        "disease_name": "Peho-Like syndrome",
+        "score": 12.187386181940681
+      },
+      {
+        "rank": 4,
+        "disease_id": "OMIM:620149",
+        "disease_name": "Developmental and epileptic encephalopathy 110",
+        "score": 12.187386181940681
+      },
+      {
+        "rank": 5,
+        "disease_id": "OMIM:620455",
+        "disease_name": "Neurodevelopmental disorder with hypotonia and speech delay, with or without seizures",
+        "score": 12.187386181940681
+      }
+    ],
+    "n_tied_at_top": 11,
+    "asxl": {
+      "ASXL1": {
+        "disease": "Bohring-Opitz syndrome",
+        "rank_range": [
+          361,
+          361
+        ]
+      },
+      "ASXL2": {
+        "disease": "Shashi-Pena syndrome",
+        "rank_range": [
+          94,
+          94
+        ]
+      },
+      "ASXL3": {
+        "disease": "Bainbridge-Ropers syndrome",
+        "rank_range": [
+          65,
+          65
+        ]
+      }
+    }
+  },
+  "resnik_null": {
+    "top5": [
+      {
+        "rank": 1,
+        "disease_id": "OMIM:300716",
+        "disease_name": "Intellectual developmental disorder, X-linked 95",
+        "score": 6.389047671326731
+      },
+      {
+        "rank": 2,
+        "disease_id": "OMIM:301116",
+        "disease_name": "Intellectual developmental disorder, X-linked 113",
+        "score": 6.274336384615549
+      },
+      {
+        "rank": 3,
+        "disease_id": "OMIM:617816",
+        "disease_name": "Glycosylphosphatidylinositol biosynthesis defect 16",
+        "score": 6.217334331758972
+      },
+      {
+        "rank": 4,
+        "disease_id": "OMIM:611093",
+        "disease_name": "Intellectual developmental disorder, autosomal recessive 7",
+        "score": 5.867367760822692
+      },
+      {
+        "rank": 5,
+        "disease_id": "OMIM:611096",
+        "disease_name": "Intellectual developmental disorder, autosomal recessive 10",
+        "score": 5.798810071227332
+      }
+    ],
+    "n_tied_at_top": 1,
+    "asxl": {
+      "ASXL1": {
+        "disease": "Bohring-Opitz syndrome",
+        "rank_range": [
+          4197,
+          4197
+        ]
+      },
+      "ASXL2": {
+        "disease": "Shashi-Pena syndrome",
+        "rank_range": [
+          2416,
+          2416
+        ]
+      },
+      "ASXL3": {
+        "disease": "Bainbridge-Ropers syndrome",
+        "rank_range": [
+          2919,
+          2919
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1646 @@
+{
+  "A. in-sample (optimistic)": {
+    "overlap": {
+      "gini": 0.8322562829948933,
+      "share_top1pct": 0.24333530805687204,
+      "spearman_appearances_vs_n_annotations": 0.6095998791812414,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:117360",
+          "disease_name": "Spinocerebellar ataxia 29, congenital nonprogressive",
+          "appearances": 150,
+          "pct_of_cases": 10.0,
+          "n_annotations": 125
+        },
+        {
+          "disease_id": "OMIM:147920",
+          "disease_name": "Kabuki syndrome 1",
+          "appearances": 142,
+          "pct_of_cases": 9.466666666666667,
+          "n_annotations": 156
+        },
+        {
+          "disease_id": "OMIM:117550",
+          "disease_name": "Sotos syndrome",
+          "appearances": 109,
+          "pct_of_cases": 7.266666666666667,
+          "n_annotations": 120
+        },
+        {
+          "disease_id": "OMIM:122470",
+          "disease_name": "Cornelia de Lange syndrome 1",
+          "appearances": 107,
+          "pct_of_cases": 7.133333333333334,
+          "n_annotations": 121
+        },
+        {
+          "disease_id": "OMIM:115150",
+          "disease_name": "Cardiofaciocutaneous syndrome 1",
+          "appearances": 93,
+          "pct_of_cases": 6.2,
+          "n_annotations": 108
+        },
+        {
+          "disease_id": "OMIM:256810",
+          "disease_name": "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type)",
+          "appearances": 86,
+          "pct_of_cases": 5.733333333333333,
+          "n_annotations": 173
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 77,
+          "pct_of_cases": 5.133333333333334,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:180849",
+          "disease_name": "Rubinstein-Taybi syndrome 1",
+          "appearances": 75,
+          "pct_of_cases": 5.0,
+          "n_annotations": 136
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 73,
+          "pct_of_cases": 4.866666666666666,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 71,
+          "pct_of_cases": 4.733333333333333,
+          "n_annotations": 193
+        }
+      ]
+    },
+    "ic_overlap": {
+      "gini": 0.7665993328640477,
+      "share_top1pct": 0.18638921800947866,
+      "spearman_appearances_vs_n_annotations": 0.6740640493832453,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 82,
+          "pct_of_cases": 5.466666666666667,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 81,
+          "pct_of_cases": 5.4,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 74,
+          "pct_of_cases": 4.933333333333334,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:147920",
+          "disease_name": "Kabuki syndrome 1",
+          "appearances": 72,
+          "pct_of_cases": 4.8,
+          "n_annotations": 156
+        },
+        {
+          "disease_id": "OMIM:256810",
+          "disease_name": "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type)",
+          "appearances": 69,
+          "pct_of_cases": 4.6,
+          "n_annotations": 173
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 64,
+          "pct_of_cases": 4.266666666666667,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 64,
+          "pct_of_cases": 4.266666666666667,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:621220",
+          "disease_name": "Guillouet-Gordon syndrome",
+          "appearances": 61,
+          "pct_of_cases": 4.066666666666666,
+          "n_annotations": 189
+        },
+        {
+          "disease_id": "OMIM:117360",
+          "disease_name": "Spinocerebellar ataxia 29, congenital nonprogressive",
+          "appearances": 61,
+          "pct_of_cases": 4.066666666666666,
+          "n_annotations": 125
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 59,
+          "pct_of_cases": 3.933333333333333,
+          "n_annotations": 193
+        }
+      ]
+    },
+    "resnik": {
+      "gini": 0.8360783695705187,
+      "share_top1pct": 0.27808198904839426,
+      "spearman_appearances_vs_n_annotations": 0.6663434522660338,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 152,
+          "pct_of_cases": 10.133333333333333,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 145,
+          "pct_of_cases": 9.666666666666666,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 143,
+          "pct_of_cases": 9.533333333333333,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 117,
+          "pct_of_cases": 7.8,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:621220",
+          "disease_name": "Guillouet-Gordon syndrome",
+          "appearances": 114,
+          "pct_of_cases": 7.6,
+          "n_annotations": 189
+        },
+        {
+          "disease_id": "OMIM:256810",
+          "disease_name": "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type)",
+          "appearances": 113,
+          "pct_of_cases": 7.533333333333333,
+          "n_annotations": 173
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 109,
+          "pct_of_cases": 7.266666666666667,
+          "n_annotations": 193
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 96,
+          "pct_of_cases": 6.4,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:604377",
+          "disease_name": "Mitochondrial complex IV deficiency, nuclear type 2",
+          "appearances": 88,
+          "pct_of_cases": 5.866666666666666,
+          "n_annotations": 122
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 87,
+          "pct_of_cases": 5.8,
+          "n_annotations": 198
+        }
+      ]
+    },
+    "resnik_bma": {
+      "gini": 0.6513615785009568,
+      "share_top1pct": 0.08649726695228246,
+      "spearman_appearances_vs_n_annotations": -0.036040163675887804,
+      "spearman_p": 0.000912875121055799,
+      "hubs": [
+        {
+          "disease_id": "OMIM:159600",
+          "disease_name": "Myoclonic epilepsy, Hartung type",
+          "appearances": 25,
+          "pct_of_cases": 1.6666666666666667,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 24,
+          "pct_of_cases": 1.6,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:614588",
+          "disease_name": "Dystonia 21",
+          "appearances": 21,
+          "pct_of_cases": 1.4,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:143050",
+          "disease_name": "Humeroradial synostosis",
+          "appearances": 21,
+          "pct_of_cases": 1.4,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:600512",
+          "disease_name": "Epilepsy, familial temporal lobe, 1",
+          "appearances": 19,
+          "pct_of_cases": 1.2666666666666666,
+          "n_annotations": 15
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 18,
+          "pct_of_cases": 1.2,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:134200",
+          "disease_name": "Facial palsy, familial recurrent peripheral",
+          "appearances": 17,
+          "pct_of_cases": 1.1333333333333333,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:601477",
+          "disease_name": "Ribbing disease",
+          "appearances": 17,
+          "pct_of_cases": 1.1333333333333333,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:126900",
+          "disease_name": "Dupuytren contracture 1",
+          "appearances": 17,
+          "pct_of_cases": 1.1333333333333333,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:616461",
+          "disease_name": "Epilepsy, familial temporal lobe, 8",
+          "appearances": 17,
+          "pct_of_cases": 1.1333333333333333,
+          "n_annotations": 6
+        }
+      ]
+    },
+    "simgic": {
+      "gini": 0.7364034786583035,
+      "share_top1pct": 0.1278335724533716,
+      "spearman_appearances_vs_n_annotations": -0.4723426422147261,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:617520",
+          "disease_name": "Microcephaly 18, primary, autosomal dominant",
+          "appearances": 55,
+          "pct_of_cases": 3.6666666666666665,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:614333",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 29",
+          "appearances": 40,
+          "pct_of_cases": 2.6666666666666665,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:616739",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 51",
+          "appearances": 39,
+          "pct_of_cases": 2.6,
+          "n_annotations": 6
+        },
+        {
+          "disease_id": "OMIM:300705",
+          "disease_name": "Xp11.22 microduplication syndrome",
+          "appearances": 36,
+          "pct_of_cases": 2.4,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:300984",
+          "disease_name": "Intellectual developmental disorder, X-linked 105",
+          "appearances": 35,
+          "pct_of_cases": 2.3333333333333335,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:619453",
+          "disease_name": "Microcephaly 28, primary, autosomal recessive",
+          "appearances": 34,
+          "pct_of_cases": 2.2666666666666666,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:172880",
+          "disease_name": "Pierre Robin syndrome and oligodactyly",
+          "appearances": 34,
+          "pct_of_cases": 2.2666666666666666,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:190420",
+          "disease_name": "Triglyceride storage disease, type I",
+          "appearances": 33,
+          "pct_of_cases": 2.2,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:614347",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 28",
+          "appearances": 33,
+          "pct_of_cases": 2.2,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:300716",
+          "disease_name": "Intellectual developmental disorder, X-linked 95",
+          "appearances": 33,
+          "pct_of_cases": 2.2,
+          "n_annotations": 2
+        }
+      ]
+    },
+    "lr": {
+      "gini": 0.8230646108118876,
+      "share_top1pct": 0.2848166765227676,
+      "spearman_appearances_vs_n_annotations": 0.6322257750558201,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 254,
+          "pct_of_cases": 16.933333333333334,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 190,
+          "pct_of_cases": 12.666666666666666,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 166,
+          "pct_of_cases": 11.066666666666666,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 143,
+          "pct_of_cases": 9.533333333333333,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 110,
+          "pct_of_cases": 7.333333333333333,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:621415",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 77",
+          "appearances": 105,
+          "pct_of_cases": 7.0,
+          "n_annotations": 154
+        },
+        {
+          "disease_id": "OMIM:604377",
+          "disease_name": "Mitochondrial complex IV deficiency, nuclear type 2",
+          "appearances": 92,
+          "pct_of_cases": 6.133333333333334,
+          "n_annotations": 122
+        },
+        {
+          "disease_id": "OMIM:621533",
+          "disease_name": "Neurodevelopmental disorder with seizures and impaired intellectual and language development",
+          "appearances": 87,
+          "pct_of_cases": 5.8,
+          "n_annotations": 134
+        },
+        {
+          "disease_id": "OMIM:621220",
+          "disease_name": "Guillouet-Gordon syndrome",
+          "appearances": 80,
+          "pct_of_cases": 5.333333333333333,
+          "n_annotations": 189
+        },
+        {
+          "disease_id": "OMIM:256810",
+          "disease_name": "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type)",
+          "appearances": 78,
+          "pct_of_cases": 5.2,
+          "n_annotations": 173
+        }
+      ]
+    },
+    "resnik_null": {
+      "gini": 0.67764047099205,
+      "share_top1pct": 0.12106768350810296,
+      "spearman_appearances_vs_n_annotations": -0.30822047441684836,
+      "spearman_p": 1.1245123426616974e-185,
+      "hubs": [
+        {
+          "disease_id": "OMIM:300582",
+          "disease_name": "Short stature, idiopathic familial",
+          "appearances": 60,
+          "pct_of_cases": 4.0,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:135950",
+          "disease_name": "Finger locking, recurrent, with intrauterine growth retardation andproportionate short stature",
+          "appearances": 48,
+          "pct_of_cases": 3.2,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:617816",
+          "disease_name": "Glycosylphosphatidylinositol biosynthesis defect 16",
+          "appearances": 42,
+          "pct_of_cases": 2.8,
+          "n_annotations": 5
+        },
+        {
+          "disease_id": "OMIM:611096",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 10",
+          "appearances": 40,
+          "pct_of_cases": 2.6666666666666665,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:614344",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 23",
+          "appearances": 40,
+          "pct_of_cases": 2.6666666666666665,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:611093",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 7",
+          "appearances": 38,
+          "pct_of_cases": 2.533333333333333,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:301116",
+          "disease_name": "Intellectual developmental disorder, X-linked 113",
+          "appearances": 36,
+          "pct_of_cases": 2.4,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:190430",
+          "disease_name": "Triglyceride storage disease, type II",
+          "appearances": 34,
+          "pct_of_cases": 2.2666666666666666,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:602025",
+          "disease_name": "Obesity, severe, susceptibility to, BMIQ9",
+          "appearances": 34,
+          "pct_of_cases": 2.2666666666666666,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:612460",
+          "disease_name": "Obesity, susceptibility to, BMIQ14",
+          "appearances": 32,
+          "pct_of_cases": 2.1333333333333333,
+          "n_annotations": 1
+        }
+      ]
+    }
+  },
+  "B. held-out mixed": {
+    "overlap": {
+      "gini": 0.8237306951373223,
+      "share_top1pct": 0.23953823953823955,
+      "spearman_appearances_vs_n_annotations": 0.625797737778456,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:117360",
+          "disease_name": "Spinocerebellar ataxia 29, congenital nonprogressive",
+          "appearances": 139,
+          "pct_of_cases": 9.266666666666667,
+          "n_annotations": 125
+        },
+        {
+          "disease_id": "OMIM:147920",
+          "disease_name": "Kabuki syndrome 1",
+          "appearances": 131,
+          "pct_of_cases": 8.733333333333333,
+          "n_annotations": 156
+        },
+        {
+          "disease_id": "OMIM:122470",
+          "disease_name": "Cornelia de Lange syndrome 1",
+          "appearances": 123,
+          "pct_of_cases": 8.2,
+          "n_annotations": 121
+        },
+        {
+          "disease_id": "OMIM:115150",
+          "disease_name": "Cardiofaciocutaneous syndrome 1",
+          "appearances": 103,
+          "pct_of_cases": 6.866666666666666,
+          "n_annotations": 108
+        },
+        {
+          "disease_id": "OMIM:117550",
+          "disease_name": "Sotos syndrome",
+          "appearances": 97,
+          "pct_of_cases": 6.466666666666667,
+          "n_annotations": 120
+        },
+        {
+          "disease_id": "OMIM:135900",
+          "disease_name": "Coffin-Siris syndrome 1",
+          "appearances": 96,
+          "pct_of_cases": 6.4,
+          "n_annotations": 104
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 94,
+          "pct_of_cases": 6.266666666666667,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:180849",
+          "disease_name": "Rubinstein-Taybi syndrome 1",
+          "appearances": 93,
+          "pct_of_cases": 6.2,
+          "n_annotations": 136
+        },
+        {
+          "disease_id": "OMIM:256810",
+          "disease_name": "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type)",
+          "appearances": 89,
+          "pct_of_cases": 5.933333333333334,
+          "n_annotations": 173
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 78,
+          "pct_of_cases": 5.2,
+          "n_annotations": 196
+        }
+      ]
+    },
+    "ic_overlap": {
+      "gini": 0.7586848943397135,
+      "share_top1pct": 0.18387926837749496,
+      "spearman_appearances_vs_n_annotations": 0.6861768625616588,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 93,
+          "pct_of_cases": 6.2,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 90,
+          "pct_of_cases": 6.0,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 75,
+          "pct_of_cases": 5.0,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:256810",
+          "disease_name": "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type)",
+          "appearances": 74,
+          "pct_of_cases": 4.933333333333334,
+          "n_annotations": 173
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 73,
+          "pct_of_cases": 4.866666666666666,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 71,
+          "pct_of_cases": 4.733333333333333,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 70,
+          "pct_of_cases": 4.666666666666667,
+          "n_annotations": 193
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 62,
+          "pct_of_cases": 4.133333333333334,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:117360",
+          "disease_name": "Spinocerebellar ataxia 29, congenital nonprogressive",
+          "appearances": 60,
+          "pct_of_cases": 4.0,
+          "n_annotations": 125
+        },
+        {
+          "disease_id": "OMIM:147920",
+          "disease_name": "Kabuki syndrome 1",
+          "appearances": 59,
+          "pct_of_cases": 3.933333333333333,
+          "n_annotations": 156
+        }
+      ]
+    },
+    "resnik": {
+      "gini": 0.8282900781919535,
+      "share_top1pct": 0.26548429229394377,
+      "spearman_appearances_vs_n_annotations": 0.6745264124387672,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 152,
+          "pct_of_cases": 10.133333333333333,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 135,
+          "pct_of_cases": 9.0,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 125,
+          "pct_of_cases": 8.333333333333334,
+          "n_annotations": 193
+        },
+        {
+          "disease_id": "OMIM:621220",
+          "disease_name": "Guillouet-Gordon syndrome",
+          "appearances": 123,
+          "pct_of_cases": 8.2,
+          "n_annotations": 189
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 122,
+          "pct_of_cases": 8.133333333333333,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 106,
+          "pct_of_cases": 7.066666666666666,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:256810",
+          "disease_name": "Mitochondrial DNA depletion syndrome 6 (hepatocerebral type)",
+          "appearances": 97,
+          "pct_of_cases": 6.466666666666667,
+          "n_annotations": 173
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 96,
+          "pct_of_cases": 6.4,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 92,
+          "pct_of_cases": 6.133333333333334,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:604377",
+          "disease_name": "Mitochondrial complex IV deficiency, nuclear type 2",
+          "appearances": 83,
+          "pct_of_cases": 5.533333333333333,
+          "n_annotations": 122
+        }
+      ]
+    },
+    "resnik_bma": {
+      "gini": 0.6445556409539032,
+      "share_top1pct": 0.08709002093510118,
+      "spearman_appearances_vs_n_annotations": -0.007564718031184615,
+      "spearman_p": 0.4865414965393953,
+      "hubs": [
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 33,
+          "pct_of_cases": 2.2,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:159600",
+          "disease_name": "Myoclonic epilepsy, Hartung type",
+          "appearances": 29,
+          "pct_of_cases": 1.9333333333333333,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:600512",
+          "disease_name": "Epilepsy, familial temporal lobe, 1",
+          "appearances": 25,
+          "pct_of_cases": 1.6666666666666667,
+          "n_annotations": 15
+        },
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 22,
+          "pct_of_cases": 1.4666666666666666,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 22,
+          "pct_of_cases": 1.4666666666666666,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:611630",
+          "disease_name": "Epilepsy, familial temporal lobe, 3",
+          "appearances": 22,
+          "pct_of_cases": 1.4666666666666666,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:616461",
+          "disease_name": "Epilepsy, familial temporal lobe, 8",
+          "appearances": 22,
+          "pct_of_cases": 1.4666666666666666,
+          "n_annotations": 6
+        },
+        {
+          "disease_id": "OMIM:608516",
+          "disease_name": "Major depressive disorder",
+          "appearances": 20,
+          "pct_of_cases": 1.3333333333333333,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:143050",
+          "disease_name": "Humeroradial synostosis",
+          "appearances": 19,
+          "pct_of_cases": 1.2666666666666666,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:612269",
+          "disease_name": "Epilepsy, childhood absence, susceptibility to, 5",
+          "appearances": 19,
+          "pct_of_cases": 1.2666666666666666,
+          "n_annotations": 1
+        }
+      ]
+    },
+    "simgic": {
+      "gini": 0.7338384471066158,
+      "share_top1pct": 0.12691527321066257,
+      "spearman_appearances_vs_n_annotations": -0.46010455371829495,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:617520",
+          "disease_name": "Microcephaly 18, primary, autosomal dominant",
+          "appearances": 54,
+          "pct_of_cases": 3.6,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:615414",
+          "disease_name": "Microcephaly 11, primary, autosomal recessive",
+          "appearances": 49,
+          "pct_of_cases": 3.2666666666666666,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:190420",
+          "disease_name": "Triglyceride storage disease, type I",
+          "appearances": 46,
+          "pct_of_cases": 3.066666666666667,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:619453",
+          "disease_name": "Microcephaly 28, primary, autosomal recessive",
+          "appearances": 46,
+          "pct_of_cases": 3.066666666666667,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:614347",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 28",
+          "appearances": 44,
+          "pct_of_cases": 2.933333333333333,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:614333",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 29",
+          "appearances": 42,
+          "pct_of_cases": 2.8,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:616739",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 51",
+          "appearances": 42,
+          "pct_of_cases": 2.8,
+          "n_annotations": 6
+        },
+        {
+          "disease_id": "OMIM:614345",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 24",
+          "appearances": 41,
+          "pct_of_cases": 2.7333333333333334,
+          "n_annotations": 5
+        },
+        {
+          "disease_id": "OMIM:300716",
+          "disease_name": "Intellectual developmental disorder, X-linked 95",
+          "appearances": 41,
+          "pct_of_cases": 2.7333333333333334,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:614728",
+          "disease_name": "Seckel syndrome 6",
+          "appearances": 37,
+          "pct_of_cases": 2.466666666666667,
+          "n_annotations": 4
+        }
+      ]
+    },
+    "lr": {
+      "gini": 0.816037440971121,
+      "share_top1pct": 0.2748766447368421,
+      "spearman_appearances_vs_n_annotations": 0.6325867204612363,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 280,
+          "pct_of_cases": 18.666666666666668,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 177,
+          "pct_of_cases": 11.8,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 151,
+          "pct_of_cases": 10.066666666666666,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 147,
+          "pct_of_cases": 9.8,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 142,
+          "pct_of_cases": 9.466666666666667,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:621533",
+          "disease_name": "Neurodevelopmental disorder with seizures and impaired intellectual and language development",
+          "appearances": 110,
+          "pct_of_cases": 7.333333333333333,
+          "n_annotations": 134
+        },
+        {
+          "disease_id": "OMIM:604377",
+          "disease_name": "Mitochondrial complex IV deficiency, nuclear type 2",
+          "appearances": 105,
+          "pct_of_cases": 7.0,
+          "n_annotations": 122
+        },
+        {
+          "disease_id": "OMIM:621415",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 77",
+          "appearances": 105,
+          "pct_of_cases": 7.0,
+          "n_annotations": 154
+        },
+        {
+          "disease_id": "OMIM:621220",
+          "disease_name": "Guillouet-Gordon syndrome",
+          "appearances": 96,
+          "pct_of_cases": 6.4,
+          "n_annotations": 189
+        },
+        {
+          "disease_id": "OMIM:621354",
+          "disease_name": "Neurodevelopmental disorder with growth impairment, quadriparesis, and poor or absent speech",
+          "appearances": 83,
+          "pct_of_cases": 5.533333333333333,
+          "n_annotations": 124
+        }
+      ]
+    },
+    "resnik_null": {
+      "gini": 0.6772632812095712,
+      "share_top1pct": 0.11744942955134038,
+      "spearman_appearances_vs_n_annotations": -0.2919382086915324,
+      "spearman_p": 6.406316005161957e-166,
+      "hubs": [
+        {
+          "disease_id": "OMIM:300582",
+          "disease_name": "Short stature, idiopathic familial",
+          "appearances": 49,
+          "pct_of_cases": 3.2666666666666666,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:135950",
+          "disease_name": "Finger locking, recurrent, with intrauterine growth retardation andproportionate short stature",
+          "appearances": 48,
+          "pct_of_cases": 3.2,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:614344",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 23",
+          "appearances": 40,
+          "pct_of_cases": 2.6666666666666665,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:617816",
+          "disease_name": "Glycosylphosphatidylinositol biosynthesis defect 16",
+          "appearances": 39,
+          "pct_of_cases": 2.6,
+          "n_annotations": 5
+        },
+        {
+          "disease_id": "OMIM:300716",
+          "disease_name": "Intellectual developmental disorder, X-linked 95",
+          "appearances": 37,
+          "pct_of_cases": 2.466666666666667,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:301116",
+          "disease_name": "Intellectual developmental disorder, X-linked 113",
+          "appearances": 37,
+          "pct_of_cases": 2.466666666666667,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:614346",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 25",
+          "appearances": 33,
+          "pct_of_cases": 2.2,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:611093",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 7",
+          "appearances": 33,
+          "pct_of_cases": 2.2,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:190430",
+          "disease_name": "Triglyceride storage disease, type II",
+          "appearances": 33,
+          "pct_of_cases": 2.2,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:602025",
+          "disease_name": "Obesity, severe, susceptibility to, BMIQ9",
+          "appearances": 32,
+          "pct_of_cases": 2.1333333333333333,
+          "n_annotations": 1
+        }
+      ]
+    }
+  },
+  "F. phenopackets, leave-publication-out (all)": {
+    "overlap": {
+      "gini": 0.8736754136078584,
+      "share_top1pct": 0.3664518601438094,
+      "spearman_appearances_vs_n_annotations": 0.6386226192602863,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 2206,
+          "pct_of_cases": 21.324311261478975,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 1876,
+          "pct_of_cases": 18.134364427259545,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:147920",
+          "disease_name": "Kabuki syndrome 1",
+          "appearances": 1276,
+          "pct_of_cases": 12.334461092315127,
+          "n_annotations": 156
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 1236,
+          "pct_of_cases": 11.9478008699855,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 1228,
+          "pct_of_cases": 11.870468825519575,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 1046,
+          "pct_of_cases": 10.111164813919768,
+          "n_annotations": 193
+        },
+        {
+          "disease_id": "OMIM:122470",
+          "disease_name": "Cornelia de Lange syndrome 1",
+          "appearances": 1024,
+          "pct_of_cases": 9.898501691638472,
+          "n_annotations": 121
+        },
+        {
+          "disease_id": "OMIM:615502",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 21",
+          "appearances": 1002,
+          "pct_of_cases": 9.685838569357177,
+          "n_annotations": 119
+        },
+        {
+          "disease_id": "OMIM:117360",
+          "disease_name": "Spinocerebellar ataxia 29, congenital nonprogressive",
+          "appearances": 892,
+          "pct_of_cases": 8.6225229579507,
+          "n_annotations": 125
+        },
+        {
+          "disease_id": "OMIM:613406",
+          "disease_name": "Witteveen-Kolk syndrome",
+          "appearances": 864,
+          "pct_of_cases": 8.351860802319962,
+          "n_annotations": 122
+        }
+      ]
+    },
+    "ic_overlap": {
+      "gini": 0.8481552310767299,
+      "share_top1pct": 0.33964420441558707,
+      "spearman_appearances_vs_n_annotations": 0.680671713159314,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 1882,
+          "pct_of_cases": 18.19236346060899,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 1743,
+          "pct_of_cases": 16.848719188013533,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 1424,
+          "pct_of_cases": 13.765103914934752,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 1267,
+          "pct_of_cases": 12.247462542290961,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:621220",
+          "disease_name": "Guillouet-Gordon syndrome",
+          "appearances": 985,
+          "pct_of_cases": 9.521507974867086,
+          "n_annotations": 189
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 884,
+          "pct_of_cases": 8.545190913484776,
+          "n_annotations": 193
+        },
+        {
+          "disease_id": "OMIM:615502",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 21",
+          "appearances": 797,
+          "pct_of_cases": 7.704204929917835,
+          "n_annotations": 119
+        },
+        {
+          "disease_id": "OMIM:621415",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 77",
+          "appearances": 780,
+          "pct_of_cases": 7.539874335427743,
+          "n_annotations": 154
+        },
+        {
+          "disease_id": "OMIM:619475",
+          "disease_name": "Developmental delay, impaired speech, and behavioral abnormalities",
+          "appearances": 743,
+          "pct_of_cases": 7.182213629772837,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:147920",
+          "disease_name": "Kabuki syndrome 1",
+          "appearances": 726,
+          "pct_of_cases": 7.017883035282745,
+          "n_annotations": 156
+        }
+      ]
+    },
+    "resnik": {
+      "gini": 0.8826802784756591,
+      "share_top1pct": 0.40180174727114987,
+      "spearman_appearances_vs_n_annotations": 0.6620074261799367,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 2266,
+          "pct_of_cases": 21.90430159497342,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 1626,
+          "pct_of_cases": 15.717738037699371,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:301118",
+          "disease_name": "Intellectual developmental disorder, X-linked syndromic 37",
+          "appearances": 1560,
+          "pct_of_cases": 15.079748670855485,
+          "n_annotations": 193
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 1549,
+          "pct_of_cases": 14.973417109714838,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:621220",
+          "disease_name": "Guillouet-Gordon syndrome",
+          "appearances": 1542,
+          "pct_of_cases": 14.905751570807153,
+          "n_annotations": 189
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 1356,
+          "pct_of_cases": 13.107781536974384,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 1277,
+          "pct_of_cases": 12.344127597873369,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 956,
+          "pct_of_cases": 9.241179313678105,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:621415",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 77",
+          "appearances": 897,
+          "pct_of_cases": 8.670855485741905,
+          "n_annotations": 154
+        },
+        {
+          "disease_id": "OMIM:615502",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 21",
+          "appearances": 854,
+          "pct_of_cases": 8.255195746737554,
+          "n_annotations": 119
+        }
+      ]
+    },
+    "resnik_bma": {
+      "gini": 0.7259337204500532,
+      "share_top1pct": 0.16590300684787296,
+      "spearman_appearances_vs_n_annotations": -0.033755814880150364,
+      "spearman_p": 0.001897792403531486,
+      "hubs": [
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 402,
+          "pct_of_cases": 3.88593523441276,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:615502",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 21",
+          "appearances": 392,
+          "pct_of_cases": 3.789270178830353,
+          "n_annotations": 119
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 384,
+          "pct_of_cases": 3.711938134364427,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:621500",
+          "disease_name": "Epilepsy, idiopathic generalized 20",
+          "appearances": 342,
+          "pct_of_cases": 3.305944900918318,
+          "n_annotations": 11
+        },
+        {
+          "disease_id": "OMIM:159600",
+          "disease_name": "Myoclonic epilepsy, Hartung type",
+          "appearances": 332,
+          "pct_of_cases": 3.209279845335911,
+          "n_annotations": 1
+        },
+        {
+          "disease_id": "OMIM:193520",
+          "disease_name": "Watson syndrome",
+          "appearances": 322,
+          "pct_of_cases": 3.112614789753504,
+          "n_annotations": 14
+        },
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 313,
+          "pct_of_cases": 3.025616239729338,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:600512",
+          "disease_name": "Epilepsy, familial temporal lobe, 1",
+          "appearances": 300,
+          "pct_of_cases": 2.899951667472209,
+          "n_annotations": 15
+        },
+        {
+          "disease_id": "OMIM:605130",
+          "disease_name": "Wiedemann-Steiner syndrome",
+          "appearances": 295,
+          "pct_of_cases": 2.8516191396810053,
+          "n_annotations": 73
+        },
+        {
+          "disease_id": "OMIM:621570",
+          "disease_name": "Cornelia de Lange syndrome 7",
+          "appearances": 289,
+          "pct_of_cases": 2.793620106331561,
+          "n_annotations": 126
+        }
+      ]
+    },
+    "simgic": {
+      "gini": 0.7235938113368332,
+      "share_top1pct": 0.1675118455574265,
+      "spearman_appearances_vs_n_annotations": -0.21349546792147872,
+      "spearman_p": 7.856724686729188e-88,
+      "hubs": [
+        {
+          "disease_id": "OMIM:616739",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 51",
+          "appearances": 473,
+          "pct_of_cases": 4.572257129047849,
+          "n_annotations": 6
+        },
+        {
+          "disease_id": "OMIM:614333",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 29",
+          "appearances": 448,
+          "pct_of_cases": 4.330594490091832,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:300716",
+          "disease_name": "Intellectual developmental disorder, X-linked 95",
+          "appearances": 364,
+          "pct_of_cases": 3.5186080231996133,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:300984",
+          "disease_name": "Intellectual developmental disorder, X-linked 105",
+          "appearances": 344,
+          "pct_of_cases": 3.3252779120347995,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:301116",
+          "disease_name": "Intellectual developmental disorder, X-linked 113",
+          "appearances": 339,
+          "pct_of_cases": 3.276945384243596,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:614345",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 24",
+          "appearances": 326,
+          "pct_of_cases": 3.151280811986467,
+          "n_annotations": 5
+        },
+        {
+          "disease_id": "OMIM:300705",
+          "disease_name": "Xp11.22 microduplication syndrome",
+          "appearances": 323,
+          "pct_of_cases": 3.122281295311745,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:614347",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 28",
+          "appearances": 321,
+          "pct_of_cases": 3.1029482841952634,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:619311",
+          "disease_name": "Hiatt-Neu-Cooper neurodevelopmental syndrome",
+          "appearances": 319,
+          "pct_of_cases": 3.083615273078782,
+          "n_annotations": 22
+        },
+        {
+          "disease_id": "OMIM:617787",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 50, with behavioral abnormalities",
+          "appearances": 309,
+          "pct_of_cases": 2.986950217496375,
+          "n_annotations": 9
+        }
+      ]
+    },
+    "lr": {
+      "gini": 0.8173715564809635,
+      "share_top1pct": 0.2926802344251766,
+      "spearman_appearances_vs_n_annotations": 0.6974419340619908,
+      "spearman_p": 0.0,
+      "hubs": [
+        {
+          "disease_id": "OMIM:615829",
+          "disease_name": "Xia-Gibbs syndrome",
+          "appearances": 2078,
+          "pct_of_cases": 20.086998550024166,
+          "n_annotations": 186
+        },
+        {
+          "disease_id": "OMIM:300868",
+          "disease_name": "Multiple congenital anomalies-hypotonia-seizures syndrome 2",
+          "appearances": 1486,
+          "pct_of_cases": 14.364427259545675,
+          "n_annotations": 196
+        },
+        {
+          "disease_id": "OMIM:621304",
+          "disease_name": "Developmental and epileptic encephalopathy 119",
+          "appearances": 1038,
+          "pct_of_cases": 10.033832769453843,
+          "n_annotations": 171
+        },
+        {
+          "disease_id": "OMIM:620887",
+          "disease_name": "Multiple mitochondrial dysfunctions syndrome 9B",
+          "appearances": 854,
+          "pct_of_cases": 8.255195746737554,
+          "n_annotations": 187
+        },
+        {
+          "disease_id": "OMIM:618505",
+          "disease_name": "Stolerman neurodevelopmental syndrome",
+          "appearances": 820,
+          "pct_of_cases": 7.926534557757371,
+          "n_annotations": 226
+        },
+        {
+          "disease_id": "OMIM:616364",
+          "disease_name": "White-Sutton syndrome",
+          "appearances": 766,
+          "pct_of_cases": 7.4045432576123735,
+          "n_annotations": 134
+        },
+        {
+          "disease_id": "OMIM:182290",
+          "disease_name": "Smith-Magenis syndrome",
+          "appearances": 700,
+          "pct_of_cases": 6.7665538907684875,
+          "n_annotations": 77
+        },
+        {
+          "disease_id": "OMIM:620851",
+          "disease_name": "ReNU syndrome",
+          "appearances": 692,
+          "pct_of_cases": 6.689221846302561,
+          "n_annotations": 198
+        },
+        {
+          "disease_id": "OMIM:621415",
+          "disease_name": "Intellectual developmental disorder, autosomal dominant 77",
+          "appearances": 643,
+          "pct_of_cases": 6.2155630739487675,
+          "n_annotations": 154
+        },
+        {
+          "disease_id": "OMIM:619475",
+          "disease_name": "Developmental delay, impaired speech, and behavioral abnormalities",
+          "appearances": 642,
+          "pct_of_cases": 6.205896568390527,
+          "n_annotations": 186
+        }
+      ]
+    },
+    "resnik_null": {
+      "gini": 0.770240525760097,
+      "share_top1pct": 0.2268447623469902,
+      "spearman_appearances_vs_n_annotations": -0.22848876852729338,
+      "spearman_p": 1.1605018345323156e-100,
+      "hubs": [
+        {
+          "disease_id": "OMIM:614344",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 23",
+          "appearances": 1052,
+          "pct_of_cases": 10.169163847269212,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:617816",
+          "disease_name": "Glycosylphosphatidylinositol biosynthesis defect 16",
+          "appearances": 982,
+          "pct_of_cases": 9.492508458192363,
+          "n_annotations": 5
+        },
+        {
+          "disease_id": "OMIM:614343",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 19",
+          "appearances": 930,
+          "pct_of_cases": 8.989850169163848,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:614346",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 25",
+          "appearances": 879,
+          "pct_of_cases": 8.496858385693573,
+          "n_annotations": 4
+        },
+        {
+          "disease_id": "OMIM:300716",
+          "disease_name": "Intellectual developmental disorder, X-linked 95",
+          "appearances": 773,
+          "pct_of_cases": 7.472208796520058,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:611093",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 7",
+          "appearances": 757,
+          "pct_of_cases": 7.3175447075882065,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:301116",
+          "disease_name": "Intellectual developmental disorder, X-linked 113",
+          "appearances": 757,
+          "pct_of_cases": 7.3175447075882065,
+          "n_annotations": 2
+        },
+        {
+          "disease_id": "OMIM:611096",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 10",
+          "appearances": 721,
+          "pct_of_cases": 6.969550507491542,
+          "n_annotations": 3
+        },
+        {
+          "disease_id": "OMIM:607417",
+          "disease_name": "Intellectual developmental disorder, autosomal recessive 2",
+          "appearances": 554,
+          "pct_of_cases": 5.355244079265345,
+          "n_annotations": 8
+        },
+        {
+          "disease_id": "OMIM:300852",
+          "disease_name": "Intellectual developmental disorder, X-linked 88",
+          "appearances": 468,
+          "pct_of_cases": 4.523924601256645,
+          "n_annotations": 4
+        }
+      ]
+    }
+  }
+}
