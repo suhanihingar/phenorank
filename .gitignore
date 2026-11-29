@@ -9,3 +9,4 @@ results/per_case_main.csv.gz
 .venv/
 results_quick/
 results_mine/
+.DS_Store

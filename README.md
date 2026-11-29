@@ -9,7 +9,10 @@ all, **how they are evaluated**: optimistic simulations, pessimistic simulations
 published cases, with source-publication leakage removed and uncertainty quantified by cluster bootstrap.
 
 > Research prototype. Not a diagnostic device. The numbers below describe ranking behaviour on curated data, not
+![phenorank demo app](results/figures/Screenshot 2026-11-28 at 1.11.20 PM.png)
 > diagnostic accuracy in a clinic.
+
+![phenorank demo app](results/figures/app_screenshot.png)
 
 ```text
 $ phenorank rank "Developmental delay" "Intellectual disability" "Feeding difficulties" \
